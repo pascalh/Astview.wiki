@@ -8,5 +8,9 @@ Welcome to the Astview wiki!
 
 `sudo apt install alex happy`
 
+## Rebuild
+
+
+[Install dependencies of haskell-gi](https://github.com/haskell-gi/haskell-gi#installation)
 
 
